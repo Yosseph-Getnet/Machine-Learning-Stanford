@@ -16,11 +16,11 @@ This repository contains my projects and notes as I work to master machine learn
 
 ### 1. Model Prediction
 Visualizing the best-fit line against the training data.
-![Model Prediction](week1/graph_week1.png)
+![Model Prediction](week1/graph_1.png)
 
 ### 2. Cost Function
 Visualizing the cost function parabola to find the minimum error.
-![Cost Function Parabola](week1/cost_function_parabola.png)
+![Cost Function Parabola](week1/graph_2.png)
 
 ---
 *Status: Week 1 Theory and Cost Function labs completed.*
