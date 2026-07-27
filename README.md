@@ -6,7 +6,7 @@ This repository contains my projects and notes as I work to master machine learn
 - [x] **Week 1: Simple Linear Regression**
     - [x] Model Representation
     - [x] Cost Function
-    - [ ] Gradient Descent (Next)
+    - [x] Gradient Descent Implementation
 - [ ] **Week 2: Multiple Linear Regression**
 - [ ] **Week 3: Logistic Regression**
 
@@ -14,13 +14,13 @@ This repository contains my projects and notes as I work to master machine learn
 
 ## Week 1: Housing Price Prediction
 
-### 1. Model Prediction
-Visualizing the best-fit line against the training data.
-![Model Prediction](week1/graph_1.png)
+### 1. Model Prediction & Gradient Descent
+Visualizing the final "Best Fit" line after running the Gradient Descent algorithm.
+![Gradient Descent Result](week1/graph_3.png)
 
 ### 2. Cost Function
 Visualizing the cost function parabola to find the minimum error.
 ![Cost Function Parabola](week1/graph_2.png)
 
 ---
-*Status: Week 1 Theory and Cost Function labs completed.*
+*Status: Week 1 Complete. Ready for Multiple Linear Regression.*
